@@ -11,3 +11,5 @@ Since all the clients/host will run Start(), Awake(), Update(), FixedUpdate(), E
 `NetTools.isServer` will let you know if you are the server.
 
 `NetTools.isClient` will let yu know if you are the client.
+
+The Server has authority over *all* objects.
