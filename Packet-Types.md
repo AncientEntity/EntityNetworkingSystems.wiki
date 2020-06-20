@@ -11,3 +11,7 @@ For the most part, you won't need to edit the packet directly. However when inst
 ### Proximity Packets
 
 Currently proximity packets are not yet implemented but are planned. They will make it so you only have to send certain packets when a client is in proximity to them. Such as animations, they only need to be updated when the player is on screen.
+
+### Packet Culling
+
+Packet culling is not yet implemented. However the plan is to give every packet a unique identifier based on the parent NetworkObject's ID, so that if you send a buffered packet, you have the ability to override it. 
