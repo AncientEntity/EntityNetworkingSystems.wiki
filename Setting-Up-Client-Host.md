@@ -30,4 +30,6 @@ Then all you have to do is initialize it, then connect to a server.
 
 ## Notes
 
-With both the NetClient/NetServer I highly suggest making them public variables, and editing them within the Unity editor.
+1. With both the NetClient/NetServer I highly suggest making them public variables, and editing them within the Unity editor.
+
+2. Make sure "NetworkData" exists and is attached to a GameObject somewhere. It is needed for Instantiating prefabs.
