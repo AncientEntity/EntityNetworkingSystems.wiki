@@ -14,4 +14,9 @@ Currently proximity packets are not yet implemented but are planned. They will m
 
 ### Packet Culling
 
-Packet culling is not yet implemented. However the plan is to give every packet a unique identifier based on the parent NetworkObject's ID, so that if you send a buffered packet, you have the ability to override it. 
+Packet Culling is when you want a newer buffered packet to override an older one that is no longer needed. Useful for editing variables, or calling RPCs. It is highly recommended you use culled buffered packets as it'll prevent your buffered packet queue from getting ridiciously big.
+
+Packet Culling has been implemented for RPCs & Network Fields. By default the RPC sendType will be culledbuffered however if you change it to buffered it won't cull.
+
+NetworkFields get automatically synced when a client joins, so there is no purpose/reason for NetworkFields to be buffered. Meaning you don't need to worry about it for them. However the logic is there just in case!
+
