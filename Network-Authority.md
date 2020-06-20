@@ -12,4 +12,6 @@ Since all the clients/host will run Start(), Awake(), Update(), FixedUpdate(), E
 
 `NetTools.isClient` will let yu know if you are the client.
 
-The Server has authority over *all* objects.
+The Server has authority over *all* objects. However IsOwner() won't return true for it, but it can still edit it.
+
+If your server is the client & host. NetTools.isServer and NetTools.isClient will both be true.
