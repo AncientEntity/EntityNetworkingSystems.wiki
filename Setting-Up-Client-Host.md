@@ -26,3 +26,8 @@ Then all you have to do is initialize it, then connect to a server.
 
 - client.ConnectToServer(ip,port);
 - You can disconnect by using `client.DisconnectFromServer();`
+
+
+## Notes
+
+With both the NetClient/NetServer I highly suggest making them public variables, and editing them within the Unity editor.
