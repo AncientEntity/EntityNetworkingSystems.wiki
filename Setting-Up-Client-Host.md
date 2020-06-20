@@ -21,8 +21,7 @@ Simply create a NetClient variable:
 `public NetClient client;`
 
 Then all you have to do is initialize it, then connect to a server.
-`
-client.Initialize()
+`client.Initialize()
 
 client.ConnectToServer(ip,port);
 `
