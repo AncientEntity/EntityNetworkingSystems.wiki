@@ -25,4 +25,4 @@ Then all you have to do is initialize it, then connect to a server.
 - client.Initialize()
 
 - client.ConnectToServer(ip,port);
-You can disconnect by using `client.DisconnectFromServer();`
+- You can disconnect by using `client.DisconnectFromServer();`
