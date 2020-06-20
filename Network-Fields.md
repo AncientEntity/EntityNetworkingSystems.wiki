@@ -12,7 +12,9 @@ To create a network field, you simply go to the NetworkObject of your choosing, 
 
 You can also create a field in code.
 
-`NetworkObject.CreateField(fieldName, value, init=NetworkField.valueInitializer.None);` Creating a field like this does not make it get created over the network, so make sure it gets created on all clients/server.
+`NetworkObject.CreateField(fieldName, value, init=NetworkField.valueInitializer.None);` 
+
+Creating a field like this does not make it get created over the network, so make sure it gets created on all clients/server.
 
 ## Editing A Field
 
