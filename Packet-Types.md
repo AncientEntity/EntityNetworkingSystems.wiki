@@ -20,3 +20,5 @@ Packet Culling has been implemented for RPCs & Network Fields. By default the RP
 
 NetworkFields get automatically synced when a client joins, so there is no purpose/reason for NetworkFields to be buffered. Meaning you don't need to worry about it for them. However the logic is there just in case!
 
+Todo: Culling Instantiated packets/packets related to that object when a culledbuffered Destroy packet is used on said object.
+
