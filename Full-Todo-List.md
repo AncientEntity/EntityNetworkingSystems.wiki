@@ -5,8 +5,9 @@ When I get around to it, a trello will be made.
 
 
 ## Features Todo
-- Higher Level Methods. Kicking/Banning/Etc. (Soon)
-- NetworkFields automatically convert Vectors/Quaternions to Serializable Variants (Soon)
-- NetworkFields to only be sent X times per second in a multipacket, this will increase efficiency (Soon)
+- Higher Level Methods. Kicking/Banning/Etc. 
+- NetworkFields automatically convert Vectors/Quaternions to Serializable Variants 
+- NetworkFields to only be sent X times per second in a multipacket, this will increase efficiency
+- Different logging levels to the console
 - Full github documentation
 - Video documentation
