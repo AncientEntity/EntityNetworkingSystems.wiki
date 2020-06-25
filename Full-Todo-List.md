@@ -10,5 +10,6 @@ When I get around to it, a trello will be made.
 - NetworkFields to only be sent X times per second in a multipacket, this will increase efficiency
 - Different logging levels to the console
 - On Timeout/Disconnect events
+- Go through and comment/cleanup code.
 - Full github documentation
 - Video documentation
