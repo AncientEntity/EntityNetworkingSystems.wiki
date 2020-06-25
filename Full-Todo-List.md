@@ -11,5 +11,6 @@ When I get around to it, a trello will be made.
 - Different logging levels to the console
 - On Timeout/Disconnect events
 - Go through and comment/cleanup code.
+- Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object.
 - Full github documentation
 - Video documentation
