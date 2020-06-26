@@ -6,7 +6,7 @@ ENS Special Network Fields are network fields with names that ENS will detect an
 - "ENS_Position" - Manages position
 - "ENS_Scale" - Manages scale
 
-
+These are case sensitive.
 
 
 
