@@ -29,3 +29,12 @@ Destroying is similar to Instantiating. Instead of you having to manually write 
 When an object gets created over the network a NetworkObject component gets attached if one isn't already on it. As well as it is assigned a network ID so both the client/server know what it is talking about.
 
 There is also sT for the send type. Check the "Packet Type" page on the wiki for more info, however it defaults to a buffered packet.
+
+### Advanced Instantiating
+
+Let's say not only do you need to instantiate an object but in the same frame set a network ID and it cant wait any frames to be done. You can pack a bunch of "NetworkFieldPackets" inside of the instantiation and it'll execute them immediately after instantiating the prefab.
+
+You simply need to pass the variable fieldDefaults into NetTools.NetInstantiate. You pass it as a List of NetworkFieldPackets.
+
+There is no need to manually code the NetworkFieldPacket each time either. You can use NetworkField.GenerateNFP<T>(fieldName, newValue);
+you can even pass immediateOnSelf, which is false by default.
