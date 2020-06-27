@@ -10,7 +10,7 @@ For the most part, you won't need to edit the packet directly. However when inst
 
 ### Proximity Packets
 
-Currently proximity packets are not yet implemented but are planned. They will make it so you only have to send certain packets when a client is in proximity to them. Such as animations, they only need to be updated when the player is on screen.
+They will make it so you only have to send certain packets when a client is in proximity to them. Such as animations, they only need to be updated when the player is on screen. By default special ENS_ packets will be proximity based.
 
 ### Packet Culling
 
