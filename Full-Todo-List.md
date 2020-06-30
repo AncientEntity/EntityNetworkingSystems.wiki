@@ -7,11 +7,13 @@ When I get around to it, a trello will be made.
 ## Features Todo
 - Higher Level Methods. Kicking/Banning/Etc. 
 - NetworkFields automatically convert Vectors/Quaternions to Serializable Variants 
-- NetworkFields to only be sent X times per second in a multipacket, this will increase efficiency
 - Different logging levels to the console
 - On Timeout/Disconnect events
 - Go through and comment/cleanup code.
-- Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object.
-- Dummy TCP Server/Client for singleplayer games.
 - Full github documentation
 - Video documentation
+
+## Finished/In Progress
+- Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done)
+- Dummy TCP Server/Client for singleplayer games. (Implemented, Not fully tested)
+- Automatic Network Animation Syncing (In Progress)
