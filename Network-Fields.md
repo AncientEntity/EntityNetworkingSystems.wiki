@@ -28,3 +28,11 @@ Simply use NetworkObject.UpdateField to update the field for you and everyone el
 `NetworkObject.GetField(fieldName);`
 
 This will return the field's value as type "object". Then you will need to cast it to whatever it should be. When I have time, or if someone wants to contribute having it able to return certain types would be helpful instead of just object.
+
+## OnValueChange
+
+If you look in a NetworkObject component and it's Network Fields, there is a UnityEvent called OnValueChange. When triggered it passes the methods attached a FieldArgs datatype, you can use `FieldArgs.GetValue<T>()' to get the field's info. You can also check for the name, network object ID.
+
+There are some cases where you need to use OnValueChangeMethods instead. In this case you have to input the Component's name and the method's name. Then it'll run it when the NetworkField changes, even passing the FieldArgs to it!
+
+You'd mostly only need to use OnValueChangeMethods when you are updating one of it's NetworkFields right after instantiating it over the network, Since if you use `NetworkObject.FieldAddOnChangeMethod()` inside of a script's Start/Awake/Etc it may not be ran until after the networkfield gets updated.
