@@ -10,6 +10,7 @@ When I get around to it, a trello will be made.
 - Different logging levels to the console
 - On Timeout/Disconnect events
 - Go through and comment/cleanup code.
+- Add OnValueChangeMethod equivalent to RPCs like the NetworkField ones.
 - Full github documentation
 - Video documentation
 
