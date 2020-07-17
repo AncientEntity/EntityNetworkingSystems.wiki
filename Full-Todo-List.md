@@ -10,11 +10,12 @@ When I get around to it, a trello will be made.
 - Different logging levels to the console
 - On Timeout/Disconnect events
 - Go through and comment/cleanup code.
-- Add OnValueChangeMethod equivalent to RPCs like the NetworkField ones.
 - Full github documentation
 - Video documentation
 
 ## Finished/In Progress
-- Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done)
+- Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
+- Add OnValueChangeMethod equivalent to RPCs like the NetworkField ones. (Done, 2020-07-16)
+- Automatic Network Animation Syncing (Done, 2020-07-15)
+- Move Sending Packets off of main thread for optimization. (In Progress)
 - Dummy TCP Server/Client for singleplayer games. (Implemented, Not fully tested)
-- Automatic Network Animation Syncing (In Progress)
