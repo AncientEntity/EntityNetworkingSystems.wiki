@@ -5,10 +5,10 @@ When I get around to it, a trello will be made.
 
 
 ## Features Todo
+- AnimationNetworkers dont get added on a singleplayer game.
 - Higher Level Methods. Kicking/Banning/Etc. 
 - NetworkFields automatically convert Vectors/Quaternions to Serializable Variants 
 - Different logging levels to the console
-- On Timeout/Disconnect events
 - Go through and comment/cleanup code.
 - Full github documentation
 - Video documentation
@@ -18,4 +18,5 @@ When I get around to it, a trello will be made.
 - Add OnValueChangeMethod equivalent to RPCs like the NetworkField ones. (Done, 2020-07-16)
 - Automatic Network Animation Syncing (Done, 2020-07-15)
 - Move Sending Packets off of main thread for optimization. (Done, 2020-07-17)
-- Dummy TCP Server/Client for singleplayer games. (Implemented, Not fully tested)
+- Dummy TCP Server/Client for singleplayer games. (Done, 2020-07-24)
+- On Timeout/Disconnect events (Done, 2020-07-24)
