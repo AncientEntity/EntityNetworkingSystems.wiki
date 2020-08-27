@@ -12,6 +12,7 @@ When I get around to it, a trello will be made.
 - Go through and comment/cleanup code.
 - Full github documentation
 - Video documentation
+- Option to compress a packet when sent
 
 ## Finished/In Progress
 - Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
