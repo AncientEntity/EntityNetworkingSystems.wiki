@@ -16,6 +16,7 @@ When I get around to it, a trello will be made.
 - Video documentation
 - Option to compress a packet when sent
 - Option to make Instantiating some GameObject's require Server Authority.
+- Warnings when NetworkField/RPC doesn't exist.
 - Log onto steam anonymous if it is dedicated server, otherwise login as the steam user.
 
 ## Finished/In Progress
