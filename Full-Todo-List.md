@@ -13,6 +13,7 @@ When I get around to it, a trello will be made.
 - Full github documentation
 - Video documentation
 - Option to compress a packet when sent
+- Option to make Instantiating some GameObject's require Server Authority.
 
 ## Finished/In Progress
 - Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
