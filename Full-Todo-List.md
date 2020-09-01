@@ -3,9 +3,6 @@
 This todo list gets constantly updated as new features & ideas come up. As well as bugs.
 When I get around to it, a trello will be made.
 
-- **As of 2020-08-28 a lot of 'Todo' are done, I just have to push it to the master branch. Should be a few days.**
-
-
 ## Features Todo
 - AnimationNetworkers dont get added on a singleplayer game.
 - Higher Level Methods. Kicking/Banning/Etc. 
