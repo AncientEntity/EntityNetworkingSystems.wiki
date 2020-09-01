@@ -16,6 +16,7 @@ When I get around to it, a trello will be made.
 - Warnings when NetworkField/RPC doesn't exist.
 - Log onto steam anonymous if it is dedicated server, otherwise login as the steam user.
 - Option for multipackets to be server only.
+- Object pooling
 
 ## Finished/In Progress
 - Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
