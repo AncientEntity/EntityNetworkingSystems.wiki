@@ -18,6 +18,7 @@ When I get around to it, a trello will be made.
 - Option for multipackets to be server only.
 - Object pooling
 - Automatic merging of small packets.
+- Custom serialization of generalized packets (instantiating/destroying/rpcs/netfields/etc)
 
 ## Finished/In Progress
 - Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
