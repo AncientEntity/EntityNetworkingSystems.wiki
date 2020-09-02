@@ -20,6 +20,7 @@ When I get around to it, a trello will be made.
 - Automatic merging of small packets.
 - Custom serialization of generalized packets (instantiating/destroying/rpcs/netfields/etc) IN PROGRESS IN SEPARATE BRANCH
 - Instead of holding the NetworkObjects in a List make it a dictionary for faster searching IMPORTANT!
+- Remove the use of Json in NetworkFieldPackets and just use serialization/binary formatter if need be.
 
 ## Finished/In Progress
 - Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
