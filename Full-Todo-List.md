@@ -4,7 +4,6 @@ This todo list gets constantly updated as new features & ideas come up. As well 
 When I get around to it, a trello will be made.
 
 ## Features Todo
-- AnimationNetworkers dont get added on a singleplayer game.
 - Higher Level Methods. Kicking/Banning/Etc. 
 - NetworkFields automatically convert Vectors/Quaternions to Serializable Variants 
 - Different logging levels to the console
@@ -13,12 +12,9 @@ When I get around to it, a trello will be made.
 - Video documentation
 - Option to compress a packet when sent
 - Option to make Instantiating some GameObject's require Server Authority.
-- Warnings when NetworkField/RPC doesn't exist.
 - Log onto steam anonymous if it is dedicated server, otherwise login as the steam user.
 - Option for multipackets to be server only.
-- Object pooling
-- Automatic merging of small packets.
-- Custom serialization of generalized packets (instantiating/destroying/rpcs/netfields/etc) IN PROGRESS IN SEPARATE BRANCH
+- Object pooling (IN PROGRESS)
 - Instead of holding the NetworkObjects in a List make it a dictionary for faster searching IMPORTANT!
 - Remove the use of Json in NetworkFieldPackets and just use serialization/binary formatter if need be.
 
@@ -29,3 +25,7 @@ When I get around to it, a trello will be made.
 - Move Sending Packets off of main thread for optimization. (Done, 2020-07-17)
 - Dummy TCP Server/Client for singleplayer games. (Done, 2020-07-24)
 - On Timeout/Disconnect events (Done, 2020-07-24)
+- AnimationNetworkers dont get added on a singleplayer game. (Done, 2020-09-02)
+- Warnings when NetworkField/RPC doesn't exist. (Done, 2020-09-03)
+- Custom serialization of generalized packets (instantiating/destroying/rpcs/netfields/etc) (Done, 2020-09-03)
+
