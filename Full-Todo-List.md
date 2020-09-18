@@ -5,18 +5,15 @@ When I get around to it, a trello will be made.
 
 ## Features Todo
 - Higher Level Methods. Kicking/Banning/Etc. 
-- NetworkFields automatically convert Vectors/Quaternions to Serializable Variants 
 - Different logging levels to the console
 - Go through and comment/cleanup code.
 - Full github documentation
 - Video documentation
-- Option to compress a packet when sent
 - Option to make Instantiating some GameObject's require Server Authority.
-- Log onto steam anonymous if it is dedicated server, otherwise login as the steam user.
 - Option for multipackets to be server only.
-- Object pooling (IN PROGRESS)
 - Instead of holding the NetworkObjects in a List make it a dictionary for faster searching IMPORTANT!
 - Remove the use of Json in NetworkFieldPackets and just use serialization/binary formatter if need be.
+- Tagging packets and being able to remove buffered packets from the buffer list via tags/GameObject IDs.
 
 ## Finished/In Progress
 - Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
@@ -28,4 +25,4 @@ When I get around to it, a trello will be made.
 - AnimationNetworkers dont get added on a singleplayer game. (Done, 2020-09-02)
 - Warnings when NetworkField/RPC doesn't exist. (Done, 2020-09-03)
 - Custom serialization of generalized packets (instantiating/destroying/rpcs/netfields/etc) (Done, 2020-09-03)
-
+- Object pooling (Done, 2020-09-18)
