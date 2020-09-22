@@ -13,7 +13,9 @@ When I get around to it, a trello will be made.
 - Option for multipackets to be server only.
 - Instead of holding the NetworkObjects in a List make it a dictionary for faster searching IMPORTANT!
 - Remove the use of Json in NetworkFieldPackets and just use serialization/binary formatter if need be.
-- Tagging packets and being able to remove buffered packets from the buffer list via tags/GameObject IDs.
+- Ability to "Tag" a packet.
+- Ability to cull buffered packet(s) based off tag
+- Ability to cull buffered packets(s) based off of related net object ID.
 
 ## Finished/In Progress
 - Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
@@ -26,3 +28,4 @@ When I get around to it, a trello will be made.
 - Warnings when NetworkField/RPC doesn't exist. (Done, 2020-09-03)
 - Custom serialization of generalized packets (instantiating/destroying/rpcs/netfields/etc) (Done, 2020-09-03)
 - Object pooling (Done, 2020-09-18)
+- UDP Backbone (Done, 2020-09-20)
