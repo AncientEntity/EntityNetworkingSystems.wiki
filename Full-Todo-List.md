@@ -16,6 +16,7 @@ When I get around to it, a trello will be made.
 - Ability to "Tag" a packet.
 - Ability to cull buffered packet(s) based off tag
 - Ability to cull buffered packets(s) based off of related net object ID.
+- Debug UI Menu
 
 ## Finished/In Progress
 - Similar to OnRPC passing RPCArgs, OnValueChange for NetworkFields should be passed a FieldArgs object. (Done, 2020-07-02)
