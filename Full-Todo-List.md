@@ -4,18 +4,14 @@ This todo list gets constantly updated as new features & ideas come up. As well 
 When I get around to it, a trello will be made.
 
 ## Features Todo
-- Higher Level Methods. Kicking/Banning/Etc. 
+- Higher Level Methods. Banning/Etc. 
 - Different logging levels to the console
 - Go through and comment/cleanup code.
 - Full github documentation
 - Video documentation
-- Option to make Instantiating some GameObject's require Server Authority.
 - Option for multipackets to be server only.
 - Instead of holding the NetworkObjects in a List make it a dictionary for faster searching IMPORTANT!
 - Remove the use of Json in NetworkFieldPackets and just use serialization/binary formatter if need be.
-- Ability to "Tag" a packet.
-- Ability to cull buffered packet(s) based off tag
-- Ability to cull buffered packets(s) based off of related net object ID.
 - Debug UI Menu
 
 ## Finished/In Progress
@@ -30,3 +26,8 @@ When I get around to it, a trello will be made.
 - Custom serialization of generalized packets (instantiating/destroying/rpcs/netfields/etc) (Done, 2020-09-03)
 - Object pooling (Done, 2020-09-18)
 - UDP Backbone (Done, 2020-09-20)
+- Ability to "Tag" a packet. (Done, 2020-12-28)
+- Ability to cull buffered packet(s) based off tag (Done, 2020-12-28)
+- Ability to cull buffered packets(s) based off of related net object ID. (Done, 2020-12-28)
+- Kicking Users (Done, 2020-12-28)
+- Option to make Instantiating some GameObject's require Server Authority. (Done, 2020-12-28)
